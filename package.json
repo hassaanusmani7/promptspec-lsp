@@ -1,0 +1,48 @@
+{
+  "name": "promptspec-lsp",
+  "displayName": "PromptSpec LSP",
+  "description": "A small VS Code LSP editor for the PromptSpec .promptx DSL.",
+  "version": "0.1.0",
+  "publisher": "mohammad-hassaan-usmani",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "promptspec",
+        "aliases": [
+          "PromptSpec",
+          "promptspec"
+        ],
+        "extensions": [
+          ".promptx"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "promptspec.generatePrompt",
+        "title": "PromptSpec: Generate Prompt Preview"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.4.5"
+  }
+}

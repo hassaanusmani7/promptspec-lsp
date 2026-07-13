@@ -1,0 +1,18 @@
+# Local Python environment
+.venv/
+
+# Node packages and compiled output
+node_modules/
+out/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code test files
+.vscode-test/
+
+# macOS files
+.DS_Store
+__MACOSX/

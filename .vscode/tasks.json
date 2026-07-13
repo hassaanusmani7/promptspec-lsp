@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PromptSpec: Compile extension",
+      "type": "npm",
+      "script": "compile",
+      "problemMatcher": "$tsc",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "PromptSpec: Run Python tests",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PromptSpec: Run all checks",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "PromptSpec: Compile extension",
+        "PromptSpec: Run Python tests"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

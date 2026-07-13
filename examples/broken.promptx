@@ -1,0 +1,6 @@
+prompt BrokenPrompt {
+  task "Summarise {{title}} using {{abstract}} and {{missing}}."
+  input title: "Title of the paper"
+  input title: "Duplicate input on purpose"
+  output pdf
+}

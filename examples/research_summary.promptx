@@ -1,0 +1,10 @@
+prompt ResearchSummary {
+  role "You are an academic assistant."
+  task "Summarise {{title}} based on the provided abstract."
+  input title: "Title of the paper"
+  input abstract: "Abstract of the paper"
+  constraint "Use simple academic English."
+  constraint "Do not invent facts beyond the provided abstract."
+  constraint "Keep the answer concise."
+  output markdown
+}
